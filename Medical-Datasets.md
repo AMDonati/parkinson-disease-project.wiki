@@ -39,6 +39,11 @@ http://lbam.med.jhmi.edu/
 * Federal Interagency Traumatic Brain Injury Research
 https://fitbir.nih.gov/content/get-account
 
+* MIDAS database
+http://www.insight-journal.org/midas/community/view/21 :  
+Designed Database of MR Brain Images of Healthy Volunteers
+Can serve as a control group against diseased subjects
+
 **Datasets type:** . 
 .jpeg, csv, txt
 
@@ -63,6 +68,6 @@ https://www.photoshare.org/: International Health and Development Images
 https://phil.cdc.gov/Default.aspx
 
 ### SOURCES
-http://www.aylward.org/notes/open-access-medical-image-repositories
-http://www.radrounds.com/profiles/blogs/list-of-open-access-medical-imaging-datasets
+http://www.aylward.org/notes/open-access-medical-image-repositories . 
+http://www.radrounds.com/profiles/blogs/list-of-open-access-medical-imaging-datasets . 
 https://rwe-navigator.eu/homepage/about/
