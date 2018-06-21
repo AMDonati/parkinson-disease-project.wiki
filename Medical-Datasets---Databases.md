@@ -1,0 +1,63 @@
+# Listing of type of Medical Datasets possibles
+
+## 1. Real-world Healthcare data
+
+**Description:**
+
+*EHR: Electronic Health Records
+
+**Datasets examples:** . 
+[The PARENT registry](http://www.parent-ror.eu/#/): Patient Registries of Europe . 
+[EFCS registry](https://www.ecfs.eu/ecfspr): The European Cystic Fibrosis Society Patient Registry
+
+**Datasets type:** . 
+.txt
+
+
+## 2. Medical Imaging Datasets
+
+**Description:**  
+
+**Datasets examples:** . 
+* List of Open Access Medical Imaging Datasets
+http://www.radrounds.com/profiles/blogs/list-of-open-access-medical-imaging-datasets
+
+* Standford Medical Imagenet
+https://aimi.stanford.edu/medical-imagenet
+-> Find the datasets...
+
+* MedPix: example of a case study on Alzheimer
+https://medpix.nlm.nih.gov/case?id=0696442f-28c1-4bfb-83a0-8e7543b7f1af
+https://medpix.nlm.nih.gov/case?id=4593b4e1-8da5-4903-a60f-36b9b0992f17
+https://medpix.nlm.nih.gov/case?id=dd405d62-e45c-4626-903c-27d9ab830c9a
+https://medpix.nlm.nih.gov/case?id=7f0812bb-8219-49c1-8280-840e376a5385
+https://medpix.nlm.nih.gov/case?id=b6fa298a-9135-4a74-b590-ef858d8c1b2e
+
+*John Hopkins Medical Institute - Laboratory of Brain Anatomical MRI Images
+http://lbam.med.jhmi.edu/
+
+* Federal Interagency Traumatic Brain Injury Research
+https://fitbir.nih.gov/content/get-account
+
+**Datasets type:** . 
+.jpeg, csv, txt
+
+### 3.Clinical Trials
+
+**Datasets examples:** .
+Memorial Sloan Kettering Cancer: 
+https://www.mskcc.org/cancer-care/clinical-trials/search?keys=&disease=1677
+
+### 4. Genetic / Bioinformatics databases
+
+**Datasets examples:** .
+http://oncokb.org/#/
+https://www.ncbi.nlm.nih.gov/
+https://usegalaxy.org/
+
+
+### ZZ.Misc
+
+**Datasets examples:** .
+https://www.photoshare.org/: International Health and Development Images
+https://phil.cdc.gov/Default.aspx
