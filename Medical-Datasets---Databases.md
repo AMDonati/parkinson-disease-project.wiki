@@ -45,7 +45,7 @@ https://fitbir.nih.gov/content/get-account
 ### 3.Clinical Trials
 
 **Datasets examples:** .
-Memorial Sloan Kettering Cancer: 
+Memorial Sloan Kettering Cancer:   
 https://www.mskcc.org/cancer-care/clinical-trials/search?keys=&disease=1677
 
 ### 4. Genetic / Bioinformatics databases
@@ -61,3 +61,8 @@ https://usegalaxy.org/
 **Datasets examples:** .
 https://www.photoshare.org/: International Health and Development Images
 https://phil.cdc.gov/Default.aspx
+
+### SOURCES
+http://www.aylward.org/notes/open-access-medical-image-repositories
+http://www.radrounds.com/profiles/blogs/list-of-open-access-medical-imaging-datasets
+https://rwe-navigator.eu/homepage/about/
