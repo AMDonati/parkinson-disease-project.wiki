@@ -1,8 +1,9 @@
 **NB: _The openfMRI project_ (with the legacy datasets and on-going datasets) seems one of the best source to exploit)**
 > Allows to work on a various range of neuro clinical experiments (eventually to be coupled).   
 > Data well-described, pre-processed, with contact information and an internal tool for data processing, analysis.
-https://openneuro.org/
-https://www.openfmri.org/dataset/
+* https://openneuro.org/  
+* https://www.openfmri.org/dataset/  
+* https://www.frontiersin.org/articles/10.3389/fninf.2013.00012/full: description of the Open fMRI initiatives
 
 ***
  
