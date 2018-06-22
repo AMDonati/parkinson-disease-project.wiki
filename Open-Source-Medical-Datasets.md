@@ -1,6 +1,13 @@
-# Listing of type of Medical Datasets possibles
+**NB: _The openfMRI project_ (with the legacy datasets and on-going datasets) seems one of the best source to exploit)**
+> Allows to work on a various range of neuro clinical experiments (eventually to be coupled).   
+> Data well-described, pre-processed, with contact information and an internal tool for data processing, analysis.
+https://openneuro.org/
+https://www.openfmri.org/dataset/
 
 ***
+ 
+
+# Listing of type of Medical Datasets possibles for the portfolio project
 
 ## SOURCES
 * http://www.aylward.org/notes/open-access-medical-image-repositories . 
@@ -64,7 +71,9 @@ Can serve as a control group against diseased subjects
 #### Datasets type:
 .jpeg, csv, txt
 
-
+### Open Source fMRI: 
+* https://legacy.openfmri.org/dataset/
+* https://openneuro.org/
 ***
 
 
@@ -113,3 +122,12 @@ https://www.kaggle.com/c/seizure-detection
 **Datasets examples:** .
 * https://www.photoshare.org/: International Health and Development Images
 * https://phil.cdc.gov/Default.aspx
+
+### ZZZ. fMRI datasets from the OpenNEURO.org initiative
+#### Legacy Datasets: 
+* https://legacy.openfmri.org/dataset/ds000117/
+* https://legacy.openfmri.org/dataset/ds000171/
+* https://legacy.openfmri.org/dataset/ds000201/: sleep deprivation
+* https://legacy.openfmri.org/dataset/ds000221/: behavioural study
+
+#### on-going datasets
