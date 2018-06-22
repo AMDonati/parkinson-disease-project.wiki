@@ -131,4 +131,7 @@ https://www.kaggle.com/c/seizure-detection
 * https://legacy.openfmri.org/dataset/ds000201/: sleep deprivation
 * https://legacy.openfmri.org/dataset/ds000221/: behavioural study
 
-#### on-going datasets
+#### Evolving datasets
+* https://openneuro.org/datasets/ds000115/versions/00001
+* https://openneuro.org/datasets/ds000240/versions/00002
+* https://openneuro.org/datasets/ds000210/versions/00002
