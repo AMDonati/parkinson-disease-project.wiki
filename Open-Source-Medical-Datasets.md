@@ -5,6 +5,9 @@
 * https://www.openfmri.org/dataset/  
 * https://www.frontiersin.org/articles/10.3389/fninf.2013.00012/full: description of the Open fMRI initiatives
 
+* Pre-processing pipeline for fMRI data: http://fmriprep.readthedocs.io/en/latest/ . 
+(part of the OpenNeuro.org tool)
+
 ***
  
 
