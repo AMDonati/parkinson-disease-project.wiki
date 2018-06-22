@@ -15,6 +15,7 @@ https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging
 
 * **Frontiersin, scientific papers in Neurosciences**: https://www.frontiersin.org/
 
+* **Computational Intelligence and Neurosciences Journal**: https://www.hindawi.com/journals/cin/
 
 ***
 
