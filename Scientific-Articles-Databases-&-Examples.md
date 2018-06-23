@@ -36,13 +36,19 @@ https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4464771/ : use of ADNI dataset (PET, MR)
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4065852/ : use of ADNI dataset
 * https://ncrad.iu.edu/docs/Publications/9_Moradi_2015.pdf: use of ADNI dataset
+* https://www.ncbi.nlm.nih.gov/pubmed/23424127 : based on EHR and genetics records
+* https://www.alzheimersanddementia.com/article/S1552-5260(17)33212-0/abstract: EHR
 
 ### Parkinson Disease
 https://onlinelibrary.wiley.com/doi/full/10.1002/mds.10593
 
 ### Deep Learning Techniques on fMRI images
+* **SOURCE**: https://scholar.google.de/scholar?q=convolutional+neural+networks+on+fMRI+images&hl=en&as_sdt=0&as_vis=1&oi=scholart
 * https://www.frontiersin.org/articles/10.3389/fninf.2018.00023/full
-* https://scholar.google.de/scholar?q=convolutional+neural+networks+on+fMRI+images&hl=en&as_sdt=0&as_vis=1&oi=scholart
+* https://www.annualreviews.org/doi/abs/10.1146/annurev-vision-082114-035447
+* https://arxiv.org/pdf/1801.05151.pdf
+* https://repository.upenn.edu/cgi/viewcontent.cgi?referer=https://www.google.de/&httpsredir=1&article=1186&context=be_papers
 
+* **TO READ in priority**: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8268732
 
 ## 3. Github repo of the scientific publications
