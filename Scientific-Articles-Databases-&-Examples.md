@@ -37,6 +37,9 @@ https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4065852/ : use of ADNI dataset
 * https://ncrad.iu.edu/docs/Publications/9_Moradi_2015.pdf: use of ADNI dataset
 
+### Parkinson Disease
+https://onlinelibrary.wiley.com/doi/full/10.1002/mds.10593
+
 ### Deep Learning Techniques on fMRI images
 * https://www.frontiersin.org/articles/10.3389/fninf.2018.00023/full
 * https://scholar.google.de/scholar?q=convolutional+neural+networks+on+fMRI+images&hl=en&as_sdt=0&as_vis=1&oi=scholart
