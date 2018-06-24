@@ -7,15 +7,17 @@ https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging
 
 * [Effective Healthcare Program - example with Alzheimer disease papers](https://effectivehealthcare.ahrq.gov/search?f%5B0%5D=field_product_health_topics%253Afield_umls_pathstrings%3ABody%20Location/Systems%3EBrain%20and%20Nerves%3EAlzheimer%27s%20Disease)
 
+* **NCBI**: https://www.ncbi.nlm.nih.gov/guide/literature/
+
 * **PubMed**: https://www.ncbi.nlm.nih.gov/pubmed/
 
 * **NeuroImage**: https://www.sciencedirect.com/journal/neuroimage/
 
-* **NCBI**: https://www.ncbi.nlm.nih.gov/guide/literature/
-
 * **Frontiersin, scientific papers in Neurosciences**: https://www.frontiersin.org/
 
 * **Computational Intelligence and Neurosciences Journal**: https://www.hindawi.com/journals/cin/
+
+* **Neurology Journals from AAN publications**: http://www.neurology.org/collection
 
 ***
 
