@@ -122,6 +122,8 @@ https://www.kaggle.com/c/seizure-detection
 
 ## 6. Global Health Data
 http://databank.worldbank.org/data/source/universal-health-coverage
+http://ghdx.healthdata.org/
+http://www.who.int/healthinfo/statistics/en/
 
 ### ZZ.Misc
 
