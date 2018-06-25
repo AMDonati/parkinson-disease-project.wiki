@@ -24,7 +24,7 @@
 ***
 
 ## 0. Synthetic Patient Care Data: 
-* Synthea Project: https://github.com/synthetichealth/module-builder
+* Synthea Project: https://github.com/synthetichealth/synthea/blob/master/README.md
 * EMRbots
 
 ## 1. Real-world Healthcare data
