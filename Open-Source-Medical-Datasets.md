@@ -19,6 +19,7 @@
 * https://rwe-navigator.eu/homepage/about/
 * https://github.com/beamandrew/medical-data
 * http://homepages.inf.ed.ac.uk/rbf/CVonline/Imagedbase.htm#biomed
+* http://biostat.mc.vanderbilt.edu/wiki/Main/DataSets
 
 
 ***
@@ -32,12 +33,14 @@
 **Description:**
 
 * EHR: Electronic Health Records
+* EMR: Electronic Medical Records
 
 **Datasets examples:** . 
 * [The PARENT registry](http://www.parent-ror.eu/#/): Patient Registries of Europe .  
 * [EFCS registry](https://www.ecfs.eu/ecfspr): The European Cystic Fibrosis Society Patient Registry
 * https://datadryad.org//resource/doi:10.5061/dryad.jp917
 * http://biostat.mc.vanderbilt.edu/wiki/Main/DataSets
+* https://mimic.physionet.org/tutorials/install-mimic-locally-ubuntu/
 
 **Datasets type:** . 
 .txt
@@ -90,6 +93,7 @@ Can serve as a control group against diseased subjects
 #### Datasets examples:
 * Memorial Sloan Kettering Cancer:   
 https://www.mskcc.org/cancer-care/clinical-trials/search?keys=&disease=1677
+* https://nctu.partners.org/ProACT
 
 ## 4. Genetic / Bioinformatics databases
 
@@ -128,6 +132,7 @@ https://www.kaggle.com/c/seizure-detection
 http://databank.worldbank.org/data/source/universal-health-coverage
 http://ghdx.healthdata.org/
 http://www.who.int/healthinfo/statistics/en/
+https://www.gapminder.org/data/
 
 ### ZZ.Misc
 
