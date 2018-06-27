@@ -1,3 +1,7 @@
+_to investigate_: Standford Medicine database: 
+https://med.stanford.edu/pediatrics/research/researchpeds/data.html
+
+
 **NB: _The openfMRI project_ (with the legacy datasets and on-going datasets) seems one of the best source to exploit)**
 > Allows to work on a various range of neuro clinical experiments (eventually to be coupled).   
 > Data well-described, pre-processed, with contact information and an internal tool for data processing, analysis.
