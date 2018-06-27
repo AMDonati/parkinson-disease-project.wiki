@@ -1,6 +1,6 @@
 _to investigate_: Standford Medicine database: 
 http://med.stanford.edu/researchit/infrastructure/clinical-data-warehouse.html : require access...
-
+https://redivis.com/StanfordPHS/STARR-Tahoe/datasets: is this one open source? 
 
 **NB: _The openfMRI project_ (with the legacy datasets and on-going datasets) seems one of the best source to exploit)**
 > Allows to work on a various range of neuro clinical experiments (eventually to be coupled).   
