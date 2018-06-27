@@ -1,5 +1,5 @@
 _to investigate_: Standford Medicine database: 
-https://med.stanford.edu/pediatrics/research/researchpeds/data.html
+http://med.stanford.edu/researchit/infrastructure/clinical-data-warehouse.html : require access...
 
 
 **NB: _The openfMRI project_ (with the legacy datasets and on-going datasets) seems one of the best source to exploit)**
