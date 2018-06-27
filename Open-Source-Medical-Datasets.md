@@ -46,6 +46,9 @@ https://redivis.com/StanfordPHS/STARR-Tahoe/datasets: is this one open source?
 * http://biostat.mc.vanderbilt.edu/wiki/Main/DataSets
 * https://mimic.physionet.org/tutorials/install-mimic-locally-ubuntu/
 
+* **Pre-built databases from open source EMR software - software list below**: 
+https://blog.capterra.com/top-7-free-open-source-emr-software-products/
+
 **Datasets type:** . 
 .txt
 
