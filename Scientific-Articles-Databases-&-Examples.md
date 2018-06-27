@@ -24,6 +24,10 @@ https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging
 
 ## 2. Scientific Papers 
 
+### Healthcare Recommender System: 
+https://link.springer.com/chapter/10.1007/978-3-319-04406-4_3
+https://dl.acm.org/citation.cfm?id=2505333
+
 ### ML and neuroimaging: 
 #### SOURCE: https://scholar.google.de/scholar?hl=en&as_sdt=0%2C5&q=machine+learning+in+neuroimaging&btnG=
 * **FULL TUTO for neuro-imaging data-processing & ML applications using sci-kit learn**: https://www.frontiersin.org/articles/10.3389/fninf.2014.00014/full
