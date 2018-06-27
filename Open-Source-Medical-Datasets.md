@@ -94,6 +94,7 @@ Can serve as a control group against diseased subjects
 * Memorial Sloan Kettering Cancer:   
 https://www.mskcc.org/cancer-care/clinical-trials/search?keys=&disease=1677
 * https://nctu.partners.org/ProACT
+* clinical trial on Parkinson disease: http://www.ppmi-info.org/
 
 ## 4. Genetic / Bioinformatics databases
 
