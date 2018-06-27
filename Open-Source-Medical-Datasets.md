@@ -63,7 +63,7 @@ http://www.radrounds.com/profiles/blogs/list-of-open-access-medical-imaging-data
 
 * **Standford Medical Imagenet**
 https://aimi.stanford.edu/medical-imagenet
--> Find the datasets...
+_This dataset is being built right now by Standford Medecine Department_
 
 * **MedPix: example of a case study on Alzheimer**
 https://medpix.nlm.nih.gov/case?id=0696442f-28c1-4bfb-83a0-8e7543b7f1af
