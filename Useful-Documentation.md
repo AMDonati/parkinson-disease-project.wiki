@@ -1,3 +1,5 @@
+# General high-level documentation
+
 ## Neuro Imaging
 * https://en.wikipedia.org/wiki/Neuroimaging
 * https://en.wikipedia.org/wiki/Magnetic_resonance_imaging_of_the_brain
@@ -21,4 +23,13 @@
 https://nilearn.github.io/introduction.html
 * niBabel: data processing for MRI  
 http://nipy.org/nibabel/gettingstarted.html
+
+***
+
+# Specialised Documentation
+
+### Parkinson Disease
+https://jamanetwork.com/collections/5826/parkinson-disease
+https://www.futurity.org/algorithm-medical-records-parkinsons-1544852/
+
 
