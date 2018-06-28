@@ -1,9 +1,2 @@
-### Global Health Data
-http://ghdx.healthdata.org/gbd-results-tool > query for personalised data extraction
-
-### Synthetic EHR 
-* if possible: Synthea 
-* if not: EMRbots
-
-### fMRI /neuro imaging datasets 
-TBD 
+see the google sheets link: 
+https://docs.google.com/spreadsheets/d/1WslbV03eFEdFJj2d11RBiaBY7myq2Y9H2cDm9RBxh9U/edit?usp=sharing
