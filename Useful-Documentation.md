@@ -31,5 +31,11 @@ http://nipy.org/nibabel/gettingstarted.html
 ### Parkinson Disease
 https://jamanetwork.com/collections/5826/parkinson-disease
 https://www.futurity.org/algorithm-medical-records-parkinsons-1544852/
+Parkinson Disease's Information Page: https://www.ninds.nih.gov/Disorders/All-Disorders/Parkinsons-Disease-Information-Page
+
+#### PD: Diagnosis & Treatments
+https://en.wikipedia.org/wiki/Management_of_Parkinson%27s_disease
+https://en.wikipedia.org/wiki/Antiparkinson_medication
+https://en.wikipedia.org/wiki/Dietary_management_of_Parkinson%27s_disease
 
 
