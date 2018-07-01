@@ -103,8 +103,15 @@ https://neurovault.org/collections/?q=
 #### Datasets examples:
 * Memorial Sloan Kettering Cancer:   
 https://www.mskcc.org/cancer-care/clinical-trials/search?keys=&disease=1677
-* https://nctu.partners.org/ProACT
-* clinical trial on Parkinson disease: http://www.ppmi-info.org/
+* **clinical trial database on ALS**: https://nctu.partners.org/ProACT
+* **clinical trial on Parkinson disease**: http://www.ppmi-info.org/
+
+
+**Database of all open source US clinical trials**:
+https://www.clinicaltrials.gov/ct2/resources/download
+
+* **Clinical trials data on brain diseases**: 
+https://www.commondataelements.ninds.nih.gov/PD.aspx#tab=Data_Standards 
 
 ## 4. Genetic / Bioinformatics databases
 
