@@ -39,4 +39,9 @@ https://en.wikipedia.org/wiki/Management_of_Parkinson%27s_disease
 https://en.wikipedia.org/wiki/Antiparkinson_medication
 https://en.wikipedia.org/wiki/Dietary_management_of_Parkinson%27s_disease
 
+#### PD Research: 
+From the JDPN Research: Clinical research about the effectiveness of PD's drugs
+http://www.neurodegenerationresearch.eu/survey/title-of-pia-large-randomised-assessment-of-the-relative-cost-effectiveness-of-different-classes-of-drugs-for-parkinsons-disease-pd-med/
+> **_Person to contact_**
+
 
