@@ -29,10 +29,15 @@ http://nipy.org/nibabel/gettingstarted.html
 # Specialised Documentation
 
 ### Parkinson Disease
-https://jamanetwork.com/collections/5826/parkinson-disease
-https://www.futurity.org/algorithm-medical-records-parkinsons-1544852/
-Parkinson Disease's Information Page: https://www.ninds.nih.gov/Disorders/All-Disorders/Parkinsons-Disease-Information-Page
-https://www.epda.eu.com/latest/resources/pd-doc/
+* https://jamanetwork.com/collections/5826/parkinson-disease
+* https://www.futurity.org/algorithm-medical-records-parkinsons-1544852/
+* Parkinson Disease's Information Page: https://www.ninds.nih.gov/Disorders/All-Disorders/Parkinsons-Disease-Information-Page
+* https://www.epda.eu.com/latest/resources/pd-doc/
+* http://www.mayfieldclinic.com/PE-PD.htm
+* https://www.michaeljfox.org/
+* https://parkinsonsnewstoday.com/
+* https://www.webmd.com/parkinsons-disease/parkinsons-disease-overview#1
+
 
 #### PD: Diagnosis & Treatments
 https://en.wikipedia.org/wiki/Management_of_Parkinson%27s_disease
@@ -42,7 +47,6 @@ https://en.wikipedia.org/wiki/Dietary_management_of_Parkinson%27s_disease
 #### PD Research: 
 * From the JDPN Research: Clinical research about the effectiveness of PD's drugs
 http://www.neurodegenerationresearch.eu/survey/title-of-pia-large-randomised-assessment-of-the-relative-cost-effectiveness-of-different-classes-of-drugs-for-parkinsons-disease-pd-med/
-> **_Person to contact_**
 
 * Other interesting JDPN research projects:  
     * http://www.neurodegenerationresearch.eu/survey/title-of-pidefining-the-phenotype-of-depression-in-parkinsons-disease-a-prospective-longitudinal-study-of-clinical-features-risk-factors-and-impact-on-outcome/
