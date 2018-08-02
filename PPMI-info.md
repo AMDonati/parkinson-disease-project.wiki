@@ -20,7 +20,8 @@ Longitudinal, multi-center study to assess progression of clinical features, ima
 
 ### Inclusion/Exclusion guidelines
 
-###Statistical Methods: 
+###Statistical Methods:  
+ 
 Changes from baseline to the one year, two year, three year, four year and five years evaluations will be calculated and summarized descriptively. We will calculate 95% confidence intervals for the mean rate of change and between subject variability, For this purpose the between subject variability will be estimated by fitting mixed models to all available data. Correlations will be calculated between the different measures, for example between change in total MDS-UPDRS and change in DAT uptake or alpha-synuclein levels.
 
 ### Hospital Visits Time Period: 
