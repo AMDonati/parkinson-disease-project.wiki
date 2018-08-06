@@ -17,7 +17,11 @@
 
 * [Automatic Classification and Prediction Models for Early PD Diagnosis from SPECT Imaging](http://people.cse.iitd.ernet.in/~%20sumantra/publications/eswa13_classification_riskpred.pdf)
 
-* [Computer-Aided Diagnosis of PD using CVNN and mRMR Feature Selection algo](https://scholar.google.com/scholar_url?url=http://downloads.hindawi.com/journals/jhe/2015/493865.pdf&hl=en&sa=T&oi=gsb-gga&ct=res&cd=0&d=7531569273440264988&ei=_7diW47bIYHmmwHp463YCw&scisig=AAGBfm2AM667Rt5m5bkJ9SQFwixfl5RAHQ)
+* [Computer-Aided Diagnosis of PD using CVNN and mRMR Feature Selection algo]
+(https://scholar.google.com/scholar_url?url=http://downloads.hindawi.com/journals/jhe/2015/493865.pdf&hl=en&sa=T&oi=gsb-gga&ct=res&cd=0&d=7531569273440264988&ei=_7diW47bIYHmmwHp463YCw&scisig=AAGBfm2AM667Rt5m5bkJ9SQFwixfl5RAHQ)
+
+###  Tutorials/Classes/ressources for DS technos used: 
+* https://nvidia.qwiklab.com/quests/14
 
 
 
