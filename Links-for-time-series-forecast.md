@@ -1,8 +1,11 @@
-https://machinelearningmastery.com/time-series-forecasting-methods-in-python-cheat-sheet/
-https://machinelearningmastery.com/introduction-to-time-series-forecasting-with-python/
-https://machinelearningmastery.com/taxonomy-of-time-series-forecasting-problems/
-https://machinelearningmastery.com/taxonomy-of-time-series-forecasting-problems/
-https://machinelearningmastery.com/how-to-develop-a-skilful-time-series-forecasting-model/
+* https://machinelearningmastery.com/time-series-forecasting-methods-in-python-cheat-sheet/
+* https://machinelearningmastery.com/introduction-to-time-series-forecasting-with-python/
+* https://machinelearningmastery.com/taxonomy-of-time-series-forecasting-problems/
+* https://machinelearningmastery.com/taxonomy-of-time-series-forecasting-problems/
+
+#### using DL: 
+* https://machinelearningmastery.com/how-to-develop-a-skilful-time-series-forecasting-model/using DL
+* https://mapr.com/blog/deep-learning-tensorflow/
 
 ### Predicting time-series of EHR/ data-mining of time series of EHR
 * https://www.nature.com/articles/s41746-018-0029-1.pdf: **this one might be really relevant for my problem**
@@ -10,7 +13,7 @@ https://machinelearningmastery.com/how-to-develop-a-skilful-time-series-forecast
 * https://ac.els-cdn.com/S1532046416301654/1-s2.0-S1532046416301654-main.pdf?_tid=4b9d712d-66cb-40c6-b4aa-e7abb0f9ec37&acdnat=1533922921_8242ea50b0e5c95f1d6d252adfbaa7a7
 *https://reader.elsevier.com/reader/sd/FD9B54351953FD9427CDE8600FE2BC355505A01313FBC234CEB086D7E38D85592813179D5043FC287D7E355CF82CB114
 
-### Using DL Methods: 
+#### Using DL Methods: 
 * https://arxiv.org/pdf/1706.03446.pdf: **TO READ IN PRIORITY**: all the DL Methods for EHR problems. 
 * https://arxiv.org/pdf/1807.01705.pdf: use transfer learning from the MIMIC database to predict time series of EHR. 
 
