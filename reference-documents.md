@@ -12,9 +12,13 @@
 
 * [Hidden semi-Markov model-based methodology for multi-sensor equipment health diagnosis and prognosis](http://www.paper.edu.cn/scholar/showpdf/MUz2AN0INTz0QxeQh)
 
-
-[Predicting Alzheimer’s disease: a neuroimaging study with
+### TO READ
+*[Predicting Alzheimer’s disease: a neuroimaging study with
 3D convolutional neural networks] (https://arxiv.org/pdf/1502.02506.pdf)
+
+* [Complexity in mood disorder diagnosis:fMRI connectivity networks predicted medication-class of response in complex patients]:
+(https://onlinelibrary.wiley.com/doi/epdf/10.1111/acps.12945)
+
 
 ### Papers using the PPMI dataset: 
 * [Improved Prediction of outcome in PD using radiomics analysis of longitudinal DAT SPECT images](https://reader.elsevier.com/reader/sd/DB93D0D9B232E556DCE285F18427998FE1ECCFB653E1B3FD96A3A135844E06FEFBC270250EE21793FF3F9EB1556B5BF2)
