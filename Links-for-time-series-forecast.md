@@ -4,7 +4,7 @@
 * https://machinelearningmastery.com/taxonomy-of-time-series-forecasting-problems/
 
 #### using DL: 
-* https://machinelearningmastery.com/how-to-develop-a-skilful-time-series-forecasting-model/using DL
+* https://machinelearningmastery.com/how-to-develop-a-skilful-time-series-forecasting-model/usingDL
 * https://mapr.com/blog/deep-learning-tensorflow/
 
 ### Predicting time-series of EHR/ data-mining of time series of EHR
