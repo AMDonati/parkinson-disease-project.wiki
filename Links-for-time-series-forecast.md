@@ -1,10 +1,17 @@
+### General
 * https://machinelearningmastery.com/time-series-forecasting-methods-in-python-cheat-sheet/
 * https://machinelearningmastery.com/introduction-to-time-series-forecasting-with-python/
 * https://machinelearningmastery.com/taxonomy-of-time-series-forecasting-problems/
-* https://machinelearningmastery.com/taxonomy-of-time-series-forecasting-problems/
+* https://medium.com/open-machine-learning-course/open-machine-learning-course-topic-9-time-series-analysis-in-python-a270cb05e0b3
+
+### Using statistical methods
+* https://people.duke.edu/~rnau/411home.htm
+* http://www.blackarbs.com/blog/time-series-analysis-in-python-linear-models-to-garch/11/1/2016
+
+### Using classical ML:
 
 #### using DL: 
-* https://machinelearningmastery.com/how-to-develop-a-skilful-time-series-forecasting-model/usingDL
+* https://machinelearningmastery.com/time-series-prediction-lstm-recurrent-neural-networks-python-keras/
 * https://mapr.com/blog/deep-learning-tensorflow/
 
 ### Predicting time-series of EHR/ data-mining of time series of EHR
