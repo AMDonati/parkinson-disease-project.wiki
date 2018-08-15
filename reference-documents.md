@@ -19,6 +19,8 @@
 * [Complexity in mood disorder diagnosis:fMRI connectivity networks predicted medication-class of response in complex patients]:
 (https://onlinelibrary.wiley.com/doi/epdf/10.1111/acps.12945)
 
+* TO READ IN PRIORITY: https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-017-1898-z
+
 
 ### Papers using the PPMI dataset: 
 * [Improved Prediction of outcome in PD using radiomics analysis of longitudinal DAT SPECT images](https://reader.elsevier.com/reader/sd/DB93D0D9B232E556DCE285F18427998FE1ECCFB653E1B3FD96A3A135844E06FEFBC270250EE21793FF3F9EB1556B5BF2)
