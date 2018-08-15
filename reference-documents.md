@@ -13,11 +13,10 @@
 * [Hidden semi-Markov model-based methodology for multi-sensor equipment health diagnosis and prognosis](http://www.paper.edu.cn/scholar/showpdf/MUz2AN0INTz0QxeQh)
 
 ### TO READ
-*[Predicting Alzheimer’s disease: a neuroimaging study with
+* [Predicting Alzheimer’s disease: a neuroimaging study with
 3D convolutional neural networks] (https://arxiv.org/pdf/1502.02506.pdf)
 
-* [Complexity in mood disorder diagnosis:fMRI connectivity networks predicted medication-class of response in complex patients]:
-(https://onlinelibrary.wiley.com/doi/epdf/10.1111/acps.12945)
+* [Complexity in mood disorder diagnosis:fMRI connectivity networks predicted medication-class of response in complex patients](https://onlinelibrary.wiley.com/doi/epdf/10.1111/acps.12945)
 
 * TO READ IN PRIORITY: https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-017-1898-z
 
@@ -33,5 +32,8 @@
 ###  Tutorials/Classes/ressources for DS technos used: 
 * https://nvidia.qwiklab.com/quests/14
 
+### About multi-label classification w/ Neural Networks - tutorials: 
+* https://www.pyimagesearch.com/2018/05/07/multi-label-classification-with-keras/
+* https://www.depends-on-the-definition.com/guide-to-multi-label-classification-with-neural-networks/
 
 
