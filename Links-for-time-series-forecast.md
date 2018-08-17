@@ -3,6 +3,7 @@
 * https://machinelearningmastery.com/introduction-to-time-series-forecasting-with-python/
 * https://machinelearningmastery.com/taxonomy-of-time-series-forecasting-problems/
 * https://medium.com/open-machine-learning-course/open-machine-learning-course-topic-9-time-series-analysis-in-python-a270cb05e0b3
+* https://medium.com/open-machine-learning-course/open-machine-learning-course-topic-9-time-series-analysis-in-python-a270cb05e0b3
 
 ### Using statistical methods
 * https://people.duke.edu/~rnau/411home.htm
