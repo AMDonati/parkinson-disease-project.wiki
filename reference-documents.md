@@ -1,6 +1,9 @@
 ### Similar Problem than mine with a good github repo: 
 https://arxiv.org/pdf/1710.04373.pdf
 
+### Deep Learning for Time-Series Analysis paper:
+https://arxiv.org/pdf/1701.01887.pdf
+
 ### Papers presenting disease progression models or related topics 
 
 * [Multi-Modal Multi-Task Learning for Joint Prediction pf Multiple Regression and Classification Variables in Alzheimer's Disease](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3230721/pdf/nihms329781.pdf)
