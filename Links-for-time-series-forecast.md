@@ -15,6 +15,8 @@
 * https://machinelearningmastery.com/time-series-prediction-lstm-recurrent-neural-networks-python-keras/
 * https://mapr.com/blog/deep-learning-tensorflow/
 * http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0180944&type=printable
+* Deep Learning Networks for Stock Market Analysis and
+Prediction: Methodology, Data Representations, and Case Studies http://dro.dur.ac.uk/21533/1/21533.pdf
 
 ### Predicting time-series of EHR/ data-mining of time series of EHR
 * https://www.nature.com/articles/s41746-018-0029-1.pdf: **this one might be really relevant for my problem**
