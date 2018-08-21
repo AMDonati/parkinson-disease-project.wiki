@@ -2,7 +2,8 @@
 
 * Choice of number of samples
    * Plot some graphs about difference in samples length and visit threshold (to show at the demo day)
-   > Ideally, you should have 
+   > Ideally, I should have a plotly(cufflinks?) interactive plot which allows to change the sample threshold in real-time. 
+   * Plot also the number of padding you need to do depending on the threshold/input timestep.  
    * Take non PD and PD people. 
 * EDA
    * Plot distribution of samples for MSEADLG and NHY for: PD only, HC only, PD+HC. 
@@ -14,6 +15,7 @@
 * Things to do specific to my dataset:
    * Select a input time-step and pad/crop accordingly 
    * add non TS features (age, race...) to the TS features
+   * CAUTION; the timestamps are not homogeneous (first 5 visits every 3 months, then 9 next ones every 6 months, then every 12 months).  
 
 * Models to train: Naive Baseline, Classic ML, DL
    * Naive model= persistence model 
