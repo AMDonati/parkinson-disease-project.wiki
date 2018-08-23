@@ -35,11 +35,11 @@ https://arxiv.org/pdf/1701.01887.pdf
 * [Computer-Aided Diagnosis of PD using CVNN and mRMR Feature Selection algo]
 (https://scholar.google.com/scholar_url?url=http://downloads.hindawi.com/journals/jhe/2015/493865.pdf&hl=en&sa=T&oi=gsb-gga&ct=res&cd=0&d=7531569273440264988&ei=_7diW47bIYHmmwHp463YCw&scisig=AAGBfm2AM667Rt5m5bkJ9SQFwixfl5RAHQ)
 
-###  Tutorials/Classes/ressources for DS technos used: 
-* https://nvidia.qwiklab.com/quests/14
 
 ### About multi-label classification w/ Neural Networks - tutorials: 
 * https://www.pyimagesearch.com/2018/05/07/multi-label-classification-with-keras/
 * https://www.depends-on-the-definition.com/guide-to-multi-label-classification-with-neural-networks/
 
+### Brains Scans processing with DL
+* https://www.frontiersin.org/articles/10.3389/fninf.2018.00023/full
 
