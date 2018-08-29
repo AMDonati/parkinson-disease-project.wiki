@@ -39,6 +39,7 @@ https://arxiv.org/pdf/1701.01887.pdf
 ### About multi-label classification w/ Neural Networks - tutorials: 
 * https://www.pyimagesearch.com/2018/05/07/multi-label-classification-with-keras/
 * https://www.depends-on-the-definition.com/guide-to-multi-label-classification-with-neural-networks/
+* http://scikit-learn.org/stable/modules/multiclass.html
 
 ### Brains Scans processing with DL
 * https://www.frontiersin.org/articles/10.3389/fninf.2018.00023/full
