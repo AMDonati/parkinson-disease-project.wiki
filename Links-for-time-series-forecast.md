@@ -1,3 +1,6 @@
+### HMM API in python (seqlearn): 
+* http://larsmans.github.io/seqlearn/reference.html#module-seqlearn.hmm
+
 ### General
 * https://machinelearningmastery.com/time-series-forecasting-methods-in-python-cheat-sheet/
 * https://machinelearningmastery.com/introduction-to-time-series-forecasting-with-python/
