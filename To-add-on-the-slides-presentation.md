@@ -1,15 +1,18 @@
-* Motivation for Disease Progression 
+* Motivation for Disease Progression - **ok done**
 * A first simple problem: Parkinson Stage Prediction @ Visit (Remove Motor & Non-Motor Assessments). 
 * Show the power of upsampling
-* How to improve the model: several tips: 
-   *HMMs
-   *Custom Metrics
-   *Ensembling of Shallow + DL models 
-   *Production 
+* A deep Learning approach: Generative LSTMs
+* How to improve the model: several tips:   
+   * HMMs
+   * Custom Metrics
+   * Ensembling of Shallow + DL models 
 * Comparison of accuracy between the 2 problems. 
-* About Next Steps: 
-  RL model for treatments
-  Proposed approach for solving fMRI data > Give the name of the second github repo. 
+* About Next Steps:   
+  * RL model for treatments
+  * Proposed approach for solving fMRI data > Give the name of the second github repo: 
+     * Motivation of the Second problem 
+     * Possible models to use for transfer learning 
+     * Quotation of the transfer learning/ fine-tuning article
 
 IN APPENDIX: 
 * Other Disease Progression Models: state & the art & results
