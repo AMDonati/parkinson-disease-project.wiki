@@ -1,11 +1,11 @@
 * Motivation for Disease Progression - **ok done**
 * A first simple problem: Parkinson Stage Prediction @ Visit (Remove Motor & Non-Motor Assessments). 
-* Show the power of upsampling
 * A deep Learning approach: Generative LSTMs
 * How to improve the model: several tips:   
    * HMMs
    * Custom Metrics
    * Ensembling of Shallow + DL models 
+   * Multi-task learning
 * Comparison of accuracy between the 2 problems. 
 * About Next Steps:   
   * RL model for treatments
